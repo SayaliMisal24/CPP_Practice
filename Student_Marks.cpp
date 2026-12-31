@@ -1,4 +1,3 @@
-// Program to store and display student marks using an array
 
 #include <iostream>
 using namespace std;
